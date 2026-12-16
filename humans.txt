@@ -1,0 +1,6 @@
+/* TEAM */
+Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com
+
+/* SITE */
+Client: Women Resource Centre (WRC), Kaniya, Ramnagar, Uttarakhand
+Standards: HTML5, CSS3, vanilla JavaScript
